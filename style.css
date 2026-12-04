@@ -209,8 +209,16 @@ p { margin: 0 0 14px; }
   font-size: 15px;
   margin: 0;
 }
-.pub-links { margin: 6px 0 0; font-size: 14.5px; font-weight: 500; }
-.pub-links a { margin-right: 14px; }
+/* Small [pdf] [code] links placed right after a paper title. */
+.pub-links {
+  font-family: var(--sans);
+  font-size: 13.5px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.pub-links a { margin-left: 4px; }
+.pub-links a::before { content: "["; }
+.pub-links a::after { content: "]"; }
 
 /* ---------- Experience ---------- */
 .entry { margin-bottom: 22px; }
